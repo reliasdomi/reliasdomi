@@ -1,37 +1,31 @@
-# Rubén Elías
+<img src="assets/banner.jpg" alt="Rubén Elías. Irrigation, drones and field software. Background: a mango orchard next to an irrigation canal, photographed from a drone.">
 
-Irrigation Engineer (**Universidad Autónoma Chapingo**) & Software Developer.  
-I work at the intersection of **applied hydrology, precision agriculture, and field software**.
+I study Irrigation Engineering at **Universidad Autónoma Chapingo**, Mexico, and I build software for farms: apps that keep working without signal, and tools that turn drone flights into maps.
 
----
+[Portfolio](https://reliasdomi.com) · [RanchUP](https://ranchup.tech) · [relias@reliasdomi.com](mailto:relias@reliasdomi.com) · [Leer en español](README.es.md)
 
-### What I do
+## From flight to map
 
-- **Crop water modeling & irrigation:** Implementing hydrological and evapotranspiration models (FAO-56 Penman-Monteith) adapted for regional agriculture in Mexico.
-- **Geomatics & 3D data:** Processing total station and differential GPS data into interactive web GIS (Leaflet, R) and 3D point cloud viewers (Potree).
-- **AgTech software:** Building offline-first and agentic tooling for farm operations (Python/FastAPI, Flutter, PostgreSQL/PostGIS).
+<img src="assets/flight-to-canopy.webp" alt="Three views: a mango orchard from the air, tree canopies outlined by the detector, and a canopy height map from LiDAR.">
 
----
+A tree count to support irrigation design in mango orchards: about **52,500 trees** (90% CI 51,700–53,000) and 150 blocks mapped over 285 ha. Each tree gets a position and a canopy outline. The code is private; the course below covers related techniques.
 
-### Selected Work
+## Open source
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| [**riego-calc**](https://github.com/reliasdomi/riego-calc) | Evapotranspiration & crop water requirement calculator based on FAO-56. | JavaScript |
-| [**nube-puntos-CARmorelia**](https://github.com/reliasdomi/nube-puntos-CARmorelia) | Web-based 3D point cloud viewer for ranch topographic surveys. | Potree, JS |
-| [**CARmorelia-arboles**](https://github.com/reliasdomi/CARmorelia-arboles-georreferenciados) | Interactive geospatial inventory of georeferenced trees. | Leaflet, R, HTML |
-| [**awesome-climate-agri**](https://github.com/reliasdomi/awesome-climate-agri) | Curated index of climate, agriculture, and water engineering resources. | Markdown |
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| [**drones-ia-agro-es**](https://github.com/reliasdomi/drones-ia-agro-es) | Hands-on course in Spanish on drones and AI for precision agriculture. The notebooks come already executed, using public data. | Python, YOLO, QGIS |
+| [**RCSimBridge**](https://github.com/reliasdomi/RCSimBridge) | Turns a DJI RC-N1 remote into a joystick for FPV simulators on macOS. Early stage: no signed download yet. | Swift, CoreHID |
+| [**garmin-mcp**](https://github.com/reliasdomi/garmin-mcp) | Local MCP server that lets Claude query your Garmin Connect data from a SQLite file on your machine. | Python, MCP |
+| [**riego-calc**](https://github.com/reliasdomi/riego-calc) | Crop water calculator for Mexico using FAO-56 Penman-Monteith. [Try it](https://reliasdomi.com/riego-calc/). Archived. | JavaScript |
 
----
+## Products
 
-### Tech & Domain Knowledge
+- **[RanchUP](https://ranchup.tech)**: farm management that works offline, covering field work, inventory, weather and costs per crop cycle. On the App Store for iPhone in Mexico; Android is in closed testing. Flutter, PowerSync, Supabase.
+- **Vega**: the assistant inside RanchUP. It answers from the farm's own records and asks for confirmation before saving anything. Python.
+- **Nova**: draw your field, choose the dose and request drone spraying. iOS and Android, private repo.
 
-- **Domain:** Irrigation engineering, FAO-56 Penman-Monteith, differential GPS, LiDAR / point clouds, GIS & cartography.
-- **Code & Tools:** Python (FastAPI), JavaScript / TypeScript, Flutter & Dart, R, PostgreSQL / PostGIS, Leaflet, Potree, Git.
+## Also online
 
----
-
-### Connect
-
-- 🌐 [Portfolio](https://reliasdomi.github.io)
-- ✉️ `al24206161@chapingo.mx`
+- [3D point cloud](https://reliasdomi.com/nube-puntos-CARmorelia/) and [tree inventory](https://reliasdomi.com/CARmorelia-arboles-georreferenciados/) from a total station and differential GPS survey.
+- [FX Lab](https://reliasdomi.com/casio-fx991ex/), a statistics guide for the Casio fx-991EX (in Spanish).
